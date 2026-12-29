@@ -1,4 +1,4 @@
-# Hi, I'm Swati Keshri 👋
+# Hi, I'm Swati Keshri 
 
 ### AI/ML Engineer | Agentic AI Developer | Full Stack MERN Developer
 
