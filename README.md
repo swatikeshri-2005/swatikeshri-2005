@@ -65,14 +65,6 @@ Git • GitHub • Docker • Linux • VS Code • AWS Fundamentals
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=swatikeshri-2005&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=swatikeshri-2005&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🎯 Current Focus
 
 - Building production-oriented Agentic AI applications
